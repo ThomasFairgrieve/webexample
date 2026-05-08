@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now - Hot Beans Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Hot Beans Web</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="team.html">Meet the Team</a></li>
+                <li><a href="jobs.html">Job Opportunities</a></li>
+                <li><a href="apply.html">Apply Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Apply to Join Hot Beans Web</h1>
+            <p>Complete the form below to start your application...</p>
+        </section>
+
+        <section class="application-form">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    
+                    <label for="firstname">First Name *</label>
+                    <input type="text" id="firstname" name="firstname" required>
+
+                    <label for="lastname">Last Name *</label>
+                    <input type="text" id="lastname" name="lastname" required>
+
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="3"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Position Details</legend>
+                    
+                    <label for="position">Position Applying For *</label>
+                    <select id="position" name="position" required>
+                        <option value="">Please select...</option>
+                        <option value="junior-web-dev">Junior Web Developer</option>
+                        <option value="trainee-fullstack">Trainee Full-Stack Developer</option>
+                    </select>
+
+                    <label for="startdate">Available Start Date *</label>
+                    <input type="date" id="startdate" name="startdate" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Qualifications</legend>
+                    
+                    <label for="qualification">Highest Qualification *</label>
+                    <select id="qualification" name="qualification" required>
+                        <option value="">Please select...</option>
+                        <option value="btec-l3">BTEC Level 3 IT</option>
+                        <option value="a-levels">A-Levels (Computing/IT)</option>
+                        <option value="degree">Degree in Computer Science</option>
+                        <option value="other">Other relevant qualification</option>
+                    </select>
+
+                    <label for="institution">Educational Institution</label>
+                    <input type="text" id="institution" name="institution">
+
+                    <label for="year">Year Completed</label>
+                    <input type="number" id="year" name="year" min="2000" max="2025">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Skills & Experience</legend>
+                    
+                    <label>Technical Skills (select all that apply)</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="skills" value="html"> HTML5</label>
+                        <label><input type="checkbox" name="skills" value="css"> CSS3</label>
+                        <label><input type="checkbox" name="skills" value="javascript"> JavaScript</label>
+                        <label><input type="checkbox" name="skills" value="react"> React</label>
+                        <label><input type="checkbox" name="skills" value="nodejs"> Node.js</label>
+                        <label><input type="checkbox" name="skills" value="python"> Python</label>
+                        <label><input type="checkbox" name="skills" value="git"> Git/Version Control</label>
+                    </div>
+
+                    <label for="experience">Relevant Experience</label>
+                    <textarea id="experience" name="experience" rows="5" placeholder="Tell us about any projects, work experience, or personal projects you have completed..."></textarea>
+
+                    <label for="why">Why Hot Beans Web? *</label>
+                    <textarea id="why" name="why" rows="5" required placeholder="Why do you want to work for Hot Beans Web? What interests you about this role?"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    
+                    <label for="portfolio">Portfolio/GitHub URL</label>
+                    <input type="url" id="portfolio" name="portfolio" placeholder="https://">
+
+                    <label for="cv">Upload CV *</label>
+                    <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+
+                    <label for="coverletter">Upload Cover Letter</label>
+                    <input type="file" id="coverletter" name="coverletter" accept=".pdf,.doc,.docx">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Consent</legend>
+                    
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="consent" required>
+                            I confirm that the information provided is accurate and complete *
+                        </label>
+                        <label>
+                            <input type="checkbox" name="privacy" required>
+                            I have read and agree to the Privacy Policy *
+                        </label>
+                        <label>
+                            <input type="checkbox" name="contact">
+                            I am happy to be contacted about future opportunities
+                        </label>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="submit-button">Submit Application</button>
+            </form>
+        </section>
+
+        <section class="application-tips">
+            <h2>Application Tips</h2>
+            <ul>
+                <li>Ensure all required fields (marked with *) are completed...</li>
+                <li>Your CV should highlight relevant technical skills and...</li>
+                <li>Include links to any projects or portfolio work...</li>
+                <li>Take time to explain why you want to work for Hot Beans Web...</li>
+                <li>Check all information carefully before submitting...</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Hot Beans Web. All rights reserved.</p>
+        <nav>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </nav>
+    </footer>
+</body>
+</html>
